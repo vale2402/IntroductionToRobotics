@@ -1,0 +1,54 @@
+1.
+I took the voltage on the LED as 2V. I calculated:
+U=5V-2V=3V for the 2 resistors in series
+I chose from existing resistors R1 as 100 ohm and R2 as 200 ohm which together gives us 300 ohm.
+Using Ohm Law we calculated:
+I=U/R(series)=3V/300 ohm=0.01A=10mA
+So U1=R1*I=100ohm*10mA=1V and U2=R2*I=200ohm*10mA=2V.
+And P1=U1*I=1*10mA=0.01W and P2=U2*I=2*10mA=0.02W.
+
+In the simulation, the circuit has:
+I=10.697mA
+U1=1.07V, U2=2.139V
+P1=11.443mW, P2=22.885mW
+
+
+
+2.
+I took the voltage on the LED as 2V. I calculated:
+U=9V-2V=7V for each resistor:
+I chose from existing resistors R1 as 700 ohm and R2 as 1.4k ohm.
+Using Ohm Law we calculated:
+I1=U/R1=7V/700 ohm=0.01A=10mA
+I2=U/R2=7V/1.4k ohm=7V/1400k ohm=0.005A=5mA
+I=I1+I2=10mA+5mA=15mA
+P1=U*I1=7*10mA=0.07W and P2=U*I2=7*5mA=0.035W
+
+In the simulation, the circuit has:
+I1=10.304mA, I2=5.199mA
+I=15.503mA
+P1=74.319mW, P2=37.845mW
+
+3.
+Paralel:
+C(paralel)=C1+C2=10microF+10microF=20microF
+RC(paralel,open)=(R1+R2)*C(paralel)=(1k ohm +1k ohm)*20microF=40ms (discharging) (button not pressed)
+3*tau=3*RC=3*40ms=120ms
+RC(paralel,closed)=R1*C(paralel)=1k ohm*20microF=20ms (charging) (button pressed)
+3*tau=3*RC=3*20ms=60ms
+
+In the simulation, the circuit has:
+RC(paralel,open)=doesn't get to 5% of the total Voltage
+RC(paralel,closed)=59.75ms
+
+Series:
+C(series)=C1*C2/(C1+C2)=10microF*10microF/(10microF+10microF)=100microF^2/20microF=5microF
+RC(series,open)=(R1+R2)*C(series)=(1k ohm +1k ohm)*5microF=10ms (discharging) (button not pressed)
+3*tau=3*RC=3*10ms=30ms
+RC(series,closed)=R1*C(series)=1k ohm*5microF=5ms (charging) (button pressed)
+3*tau=3*RC=3*5ms=15ms
+
+
+In the simulation, the circuit has:
+RC(series,open)=doesn't get to 5% of the total Voltage
+RC(series,closed)=14.95ms
