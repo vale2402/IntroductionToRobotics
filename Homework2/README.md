@@ -1,9 +1,9 @@
-# Homework 1 - Falstad Circuits
+# Homework 2 - Falstad Circuits
 
 ## Overview
 This project explores fundamental DC circuit behaviors using the Falstad Circuit Simulator. The assignment is divided into three parts: a series circuit demonstrating Kirchhoff's Voltage Law (KVL), a parallel circuit demonstrating Kirchhoff's Current Law (KCL), and an RC circuit demonstrating the charging and discharging time constants of capacitors in both series and parallel configurations. 
 
-*(Note: All calculus and formulas shown below are also available in the [Homework1_calcule](Homework1_calcule.txt) file.)*
+*(Note: All calculus and formulas shown below are also available in the [Homework2_calcule](Homework2_calcule.txt) file.)*
 
 ---
 
