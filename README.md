@@ -15,3 +15,10 @@ This private repository contains the laboratory assignments for the Introduction
 - **Implementation details:** Features ADC signal smoothing (EMA filter), PWM brightness mapping, state hysteresis to prevent LED flickering, and a non-blocking custom buzzer melody ("Bink's Sake") that plays once upon entering the high-speed threshold.
 - **Documentation:** See the [Homework 3 README](Homework3/README.md) for the full circuit, state tables, component list, and wiring details.
 - **Video:** [YouTube Demo](https://youtu.be/zw3kBiuEYhc?is=u4Bh1rjAk7MD1Arz)
+
+## [Homework 4 - Smart Lamp Controller](Homework4/README.md)
+- **Requirement:** Complete Smart Lamp Controller. The system uses a single push button to manage six operating modes (OFF, DIM, MEDIUM, FULL, BLINK, and BREATHING) relying on non-blocking timing and interrupt-assisted button handling.
+- **Files:**  Source code in folder [esp32](Homework4/esp32) and photo folder [photos](Homework4/photos) containing schematic `Homework4_schem.png`, breadboard setup `Homework4_breadboard.png` and physical setup photo `circuit_photo.jpeg`.
+- **Implementation details:** Combines a hardware interrupt (`FALLING` edge) with a 30 ms software debounce. Features advanced input detection including double-clicks (350 ms timeout) and long-presses (≥ 1000 ms). Includes an independent system heartbeat and non-blocking fading (breathing effect). The system also tracks and prints raw hardware interrupts versus validated software presses.
+- **Documentation:** See the [Homework 4 README](Homework4/README.md) for the full state table, wiring details, and explanations of mechanical bounce and double-click logic.
+- **Video:** [YouTube Demo](https://youtu.be/YiSCseaeI-M?is=81GYKZfXNbxxP3wH)
