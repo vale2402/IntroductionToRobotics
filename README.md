@@ -22,3 +22,10 @@ This private repository contains the laboratory assignments for the Introduction
 - **Implementation details:** Combines a hardware interrupt (`FALLING` edge) with a 30 ms software debounce. Features advanced input detection including double-clicks (350 ms timeout) and long-presses (≥ 1000 ms). Includes an independent system heartbeat and non-blocking fading (breathing effect). The system also tracks and prints raw hardware interrupts versus validated software presses.
 - **Documentation:** See the [Homework 4 README](Homework4/README.md) for the full state table, wiring details, and explanations of mechanical bounce and double-click logic.
 - **Video:** [YouTube Demo](https://youtu.be/YiSCseaeI-M?is=81GYKZfXNbxxP3wH)
+
+## [Homework 5 - Stop the Counter!](Homework5/README.md)
+- **Requirement:** Build a simple reaction game using the ESP32, a 74HC595 shift register, a four-digit seven-segment display, and a joystick. The player must stop a fast-paced countdown as close as possible to a target number.
+- **Files:** Source code in folder `esp32` and images `Homework5_breadboard.png`, `Homework5_schem.png`, `circuit_photo_above.jpeg`, `circuit_photo_side.jpeg`, `Serial_Monitor_result.jpeg`.
+- **Implementation details:** Uses bitwise operations and a shift register to drive a 4-digit 7-segment display (multiplexing). The game uses a non-blocking state machine with joystick dead zones for robust input. Includes Random Targets, High Scores tracking, and a secret Hacker Mode allowing the player to manipulate the digits after stopping the countdown.
+- **Documentation:** See the [Homework 5 README](Homework5/README.md) for the state machine logic, pinouts, and shift register implementation details.
+- **Video:** [YouTube Demo](https://youtu.be/mfl0mKNLItA?is=9RE71jbLH5_ebZA5)
