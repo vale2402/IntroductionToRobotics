@@ -29,3 +29,10 @@ This private repository contains the laboratory assignments for the Introduction
 - **Implementation details:** Uses bitwise operations and a shift register to drive a 4-digit 7-segment display (multiplexing). The game uses a non-blocking state machine with joystick dead zones for robust input. Includes Random Targets, High Scores tracking, and a secret Hacker Mode allowing the player to manipulate the digits after stopping the countdown.
 - **Documentation:** See the [Homework 5 README](Homework5/README.md) for the state machine logic, pinouts, and shift register implementation details.
 - **Video:** [YouTube Demo](https://youtu.be/mfl0mKNLItA?is=9RE71jbLH5_ebZA5)
+
+## [Homework 6 - Three-Floor Elevator Controller](Homework6/README.md)
+- **Requirement:** Design and build a three-floor elevator control system using the ESP32 and native ESP-IDF. The elevator responds to physical floor requests, simulates door operations and floor-to-floor movement, queues requests received while busy, and provides visual and audible feedback using non-blocking timing.
+- **Files:** Source code in folder [IDF_project](Homework6/IDF_project) and photo folder [photos](Homework6/photos) containing `Homework6_breadboard.png`, `Homework6_schem.png`, `circuit_photo_above.jpeg`, `circuit_photo_side.jpeg`, and `Serial_Monitor_result.png`.
+- **Implementation details:** Built on dual-core FreeRTOS multitasking (`buttonPollingTask` on Core 0 and `elevatorControlTask` on Core 1) with a 5-state machine (`DOORS_OPEN`, `DOORS_CLOSING`, `MOVING`, `ARRIVING`, and `FAULT_EMERGENCY`). Uses a 74HC595 shift register to drive the 7-segment floor display, directional (`SCAN`) scheduling with intermediate stops, 6 custom LEDC PWM buzzer audio cues, a dedicated door hold/close button, and an emergency stop toggle.
+- **Documentation:** See the [Homework 6 README](Homework6/README.md) for the state machine table, GPIO pinout, 74HC595 bit-to-segment mapping, and scheduling logic.
+- **Video:** [YouTube Demo](https://youtu.be/K_DWVdjW2fs?is=rx5Lv-C-29AQWnq0)
