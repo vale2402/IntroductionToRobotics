@@ -18,8 +18,8 @@ Design and build an event-driven three-floor elevator control system using the E
 - 5x Pushbuttons (tactile, 4-pin) - 3 floor request buttons (Floors 1–3), 1 door control button (hold open / accelerate close), 1 emergency stop toggle button
 - 4x LEDs - 3 pending floor request indicators (Floors 1–3) and 1 movement status indicator (`LED_MOVING`)
 - 1x Passive buzzer - audible feedback driven by the ESP32 LEDC PWM peripheral
-- <TODO: e.g., 4x 220–330 ohm> resistors - current-limiting resistors for the 4 indicator LEDs
-- <TODO: e.g., 7x 220–1000 ohm> resistors - current-limiting resistors for the 7-segment display pins (`A`–`G`)
+- 5x 220 ohm resistors - current-limiting resistors for the 4 indicator LEDs and one for buzzer
+- 8x 1000 ohm resistors - current-limiting resistors for the 7-segment display pins (`A`–`G`)
 - 1x Breadboard and jumper wires
 
 ## Circuit
