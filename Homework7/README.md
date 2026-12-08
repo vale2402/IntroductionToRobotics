@@ -162,7 +162,7 @@ The native ESP-IDF project is located in [`IDF_project/`](IDF_project/) and spli
   - `sensorsInit()` - initializes IR GPIOs, `ADC_UNIT_1` oneshot channel for the LDR, and the I2C master bus + MPU6050 wake/range registers (`±2g`, `±250 °/s`).
   - `sensorsIsLeftIrTriggered()` & `sensorsIsRightIrTriggered()` - reads digital IR inputs with configurable active-LOW logic.
   - `sensorsReadLdr()` - reads the 12-bit ADC value from `GPIO34`.
-  - `sensorsDetectShake()` - reads 6-byte accelerometer data, computes acceleration magnitude $\sqrt{a_x^2 + a_y^2 + a_z^2}$ in $g$, and checks $|\|a\| - 1.0| > \text{SHAKE\_THRESHOLD\_G}$.
+- `sensorsDetectShake()` - reads 6-byte accelerometer data, computes acceleration magnitude $\sqrt{a_x^2 + a_y^2 + a_z^2}$ in $g$, and checks `|mag - 1.0| > SHAKE_THRESHOLD_G`.
 - [`src/buzzer.hpp`](IDF_project/src/buzzer.hpp) & [`src/buzzer.cpp`](IDF_project/src/buzzer.cpp):
   - `buzzerInit()` - sets up `LEDC_TIMER_0` and `LEDC_CHANNEL_0` on `GPIO16`.
   - `buzzerPlay(SoundEffect sfx)` & `buzzerPlayCatch(int combo)` - queues non-blocking note sequences and combo-scaled catch chimes.
